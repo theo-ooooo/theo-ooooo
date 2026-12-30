@@ -15,6 +15,19 @@
 
 <table>
 <tr>
+<td width="96" align="center"><b>IF</b>FABLE</td>
+<td>
+
+### 이파블 (iffable) &nbsp;<sub>`오픈 베타 중`</sub>
+
+읽다가 마음에 안 드는 지점에서 이야기를 **갈라서 이어 쓰는** 갈래 웹소설 서비스.<br/>
+갈래 지도, 인물과 줄거리 기억, AI 이어 쓰기, 연재와 예약 발행, 한국과 글로벌 두 사이트, 관리자 화면(2단계 인증).
+
+<sub>Next.js &nbsp;/&nbsp; Node.js, PostgreSQL &nbsp;/&nbsp; AWS Lightsail, Docker, Caddy &nbsp;/&nbsp; Cloudflare, R2 &nbsp;/&nbsp; GitHub Actions 자동 배포</sub>
+
+</td>
+</tr>
+<tr>
 <td width="96" align="center"><a href="https://whenwemeet.day"><img src="https://whenwemeet.day/icon.png" width="72" alt="언제볼까" /></a></td>
 <td>
 
@@ -25,7 +38,7 @@
 
 <a href="https://whenwemeet.day"><img src="https://img.shields.io/badge/Web-whenwemeet.day-E0533D?style=flat-square" alt="Web" /></a>
 <a href="https://apps.apple.com/kr/app/id6832865813"><img src="https://img.shields.io/badge/App_Store-iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store" /></a>
-<img src="https://img.shields.io/badge/Google_Play-곧_출시-34A853?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" />
+<a href="https://play.google.com/store/apps/details?id=day.whenwemeet.app"><img src="https://img.shields.io/badge/Google_Play-Android-34A853?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
 
 <sub>Next.js 16 &nbsp;/&nbsp; NestJS 12 &nbsp;/&nbsp; Prisma, MySQL &nbsp;/&nbsp; Expo (WebView 셸, 네이티브 로그인, 푸시, 위젯) &nbsp;/&nbsp; Vercel, Railway, Cloudflare R2</sub>
 
@@ -46,7 +59,6 @@
 |---|---|---|
 | **OTT 정산 시스템** | 구독료를 시청시간 비례로 CP에 정산. 원단위 잔여배분(Largest Remainder), 수수료와 원천징수 공제 | [ott-settlement](https://github.com/theo-ooooo/ott-settlement) |
 | **루나톡** | 쇼핑몰. 상품, 주문, 결제 API, Redis 캐시로 조회 성능 개선, CRA → Next.js 마이그레이션 | [서버](https://github.com/theo-ooooo/Lunatalk-Server) / [웹](https://github.com/theo-ooooo/Lunatalk-Next) |
-| **웹툰 열람 플랫폼** | 회차 열람과 구매 플로우. Spring Boot 3.5 + Next.js 16 | [백엔드](https://github.com/theo-ooooo/webtoon-backend) / [프론트](https://github.com/theo-ooooo/webtoon-frontend) |
 
 ## 🤝 Team
 
