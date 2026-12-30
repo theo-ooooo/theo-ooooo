@@ -15,13 +15,16 @@
 
 <table>
 <tr>
-<td width="96" align="center"><b>IF</b>FABLE</td>
+<td width="96" align="center"><a href="https://iffable.com"><img src="assets/iffable.png" width="72" alt="이파블" /></a></td>
 <td>
 
-### 이파블 (iffable) &nbsp;<sub>`오픈 베타 중`</sub>
+### [이파블 (iffable)](https://iffable.com) &nbsp;<sub>`오픈 베타 중`</sub>
 
 읽다가 마음에 안 드는 지점에서 이야기를 **갈라서 이어 쓰는** 갈래 웹소설 서비스.<br/>
 갈래 지도, 인물과 줄거리 기억, AI 이어 쓰기, 연재와 예약 발행, 한국과 글로벌 두 사이트, 관리자 화면(2단계 인증).
+
+<a href="https://iffable.com"><img src="https://img.shields.io/badge/Korea-iffable.com-2440E6?style=flat-square" alt="iffable Korea" /></a>
+<a href="https://global.iffable.com"><img src="https://img.shields.io/badge/Global-global.iffable.com-2440E6?style=flat-square" alt="iffable Global" /></a>
 
 <sub>Next.js &nbsp;/&nbsp; Node.js, PostgreSQL &nbsp;/&nbsp; AWS Lightsail, Docker, Caddy &nbsp;/&nbsp; Cloudflare, R2 &nbsp;/&nbsp; GitHub Actions 자동 배포</sub>
 
